@@ -22,7 +22,7 @@ nav button{flex:1;max-width:140px;min-height:68px;border:0;background:none;borde
 /* początek */
 #start{margin:-14px -14px 0;position:relative;overflow:hidden}
 #start .tlo{display:block;width:100%;height:auto}
-#start .tyt{position:absolute;left:0;right:0;top:4.5%;text-align:center;font-size:clamp(42px,13.500vw,72px);line-height:.92;font-weight:700;color:#fff;-webkit-text-stroke:10px var(--ink);paint-order:stroke fill;letter-spacing:-.5px}
+#start .tyt{position:absolute;left:0;right:0;top:4.5%;text-align:center;font-size:clamp(42px,13.500vw,72px);line-height:.92;font-weight:700;color:#fff;text-shadow:5.0px 0.0px 0 #22305c,4.8px 1.3px 0 #22305c,4.3px 2.5px 0 #22305c,3.5px 3.5px 0 #22305c,2.5px 4.3px 0 #22305c,1.3px 4.8px 0 #22305c,0.0px 5.0px 0 #22305c,-1.3px 4.8px 0 #22305c,-2.5px 4.3px 0 #22305c,-3.5px 3.5px 0 #22305c,-4.3px 2.5px 0 #22305c,-4.8px 1.3px 0 #22305c,-5.0px 0.0px 0 #22305c,-4.8px -1.3px 0 #22305c,-4.3px -2.5px 0 #22305c,-3.5px -3.5px 0 #22305c,-2.5px -4.3px 0 #22305c,-1.3px -4.8px 0 #22305c,-0.0px -5.0px 0 #22305c,1.3px -4.8px 0 #22305c,2.5px -4.3px 0 #22305c,3.5px -3.5px 0 #22305c,4.3px -2.5px 0 #22305c,4.8px -1.3px 0 #22305c;letter-spacing:-.5px}
 #start .tyt span{display:block;color:var(--slo)}
 #start .kot{position:absolute;left:50%;bottom:3%;width:46%;transform:translateX(-50%)}
 #start .dol{margin:0;padding:18px 14px 0;background:#4fbf68;display:grid;gap:14px;justify-items:center;text-align:center;padding-bottom:26px;border-radius:0 0 34px 34px}
@@ -65,3 +65,4 @@ label{display:block;font-weight:700}input{font:inherit;font-weight:700;font-size
 @media(prefers-reduced-motion:reduce){#konf{display:none}}
 .odp button:disabled:not(.dobrze){box-shadow:none;opacity:.7}#start .dol p{text-wrap:balance}
 .plansza li:has(.tuk) h3{max-width:43%}@media(min-width:480px){#start{max-width:380px;margin:0 auto;border-radius:34px}#start .tyt{font-size:52px}}
+@media(min-width:480px) and (max-height:760px){#start{max-width:300px}#start .tyt{font-size:42px}}
