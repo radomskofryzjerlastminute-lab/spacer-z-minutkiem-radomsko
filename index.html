@@ -29,7 +29,7 @@
     <div id="dypF" class="pola"><label>Imię<input id="imie" maxlength="24" autocomplete="off"></label><canvas id="plotno" width="1080" height="1350" role="img" aria-label="Dyplom odkrywcy Radomska"></canvas><div class="bil"><button type="button" class="kup ol" id="zapisz">Zapisz dyplom</button></div></div>
   </section>
   <section id="pomoc" hidden><div class="karta">
-    <a href="https://aplikacje.radomskolastminute.pl/#minutek" style="display:flex;align-items:center;gap:12px;min-height:56px;margin-bottom:14px;color:inherit;font-weight:700"><img src="kotek.webp" width="56" height="56" alt="" style="width:56px;height:56px">Zapytaj Minutka o Radomsko</a>
+    <div style="margin:0 0 16px"><minutek-okno tekst="Zapytaj mnie o Radomsko!" pole="Zapytaj…" pytania="Co robić w weekend?|Dla dzieci|Otwarta apteka" kolor="#22305c" tlo="#fff0b8"><a href="https://aplikacje.radomskolastminute.pl/#minutek">Zapytaj Minutka</a></minutek-okno></div>
     <h2>Zanim wyruszycie</h2>
     <p>Trasa ma 8 przystanków i około 1,5 km. Zajmuje mniej więcej godzinę. Można przerwać i dokończyć innego dnia.</p>
     <p class="uw">Dzieci idą z dorosłym. Trasa przechodzi przez ulice. Zagadkę czytajcie dopiero wtedy, gdy staniecie na chodniku.</p>
@@ -51,5 +51,6 @@
 <script src="rysunki.js?v=1"></script>
 <script src="app.js?v=1"></script>
 <script src="dodaj.js"></script>
+<script src="https://aplikacje.radomskolastminute.pl/minutek.js" defer></script>
 </body>
 </html>
